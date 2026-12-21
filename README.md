@@ -135,6 +135,10 @@ A cake ordering website with Firebase authentication and Firestore integration.
 <img src="https://img.shields.io/badge/GitHub-Follow-1A1033?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-9B59B6?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
 </div>
 
 ---
